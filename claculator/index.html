@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <div class="display-container">
+            <div class="history" id="history">Text Expression</div>
+            <div class="current-output" id="output">0</div>
+        </div>
+
+        <div class="keypad">
+            <button class="key action" onclick="clearScreen()">AC</button>
+            <button class="key action" onclick="deleteLast()">&larr;</button>
+            <button class="key action" onclick="appendValue('%')">%</button>
+            <button class="key operator" onclick="appendValue('/')">&divide;</button>
+
+            <button class="key" onclick="appendValue('7')">7</button>
+            <button class="key" onclick="appendValue('8')">8</button>
+            <button class="key" onclick="appendValue('9')">9</button>
+            <button class="key operator" onclick="appendValue('*')">&times;</button>
+
+            <button class="key" onclick="appendValue('4')">4</button>
+            <button class="key" onclick="appendValue('5')">5</button>
+            <button class="key" onclick="appendValue('6')">6</button>
+            <button class="key operator" onclick="appendValue('-')">-</button>
+
+            <button class="key" onclick="appendValue('1')">1</button>
+            <button class="key" onclick="appendValue('2')">2</button>
+            <button class="key" onclick="appendValue('3')">3</button>
+            <button class="key operator" onclick="appendValue('+')">+</button>
+
+            <button class="key double" onclick="appendValue('0')">0</button>
+            <button class="key" onclick="appendValue('.')">.</button>
+            <button class="key equals" onclick="calculateResult()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
